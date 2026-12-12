@@ -1,6 +1,12 @@
-# Trabalho IT Next — Sistema de Upload, Validação, Catalogação e Análise de Estruturas de Banco de Dados
+# IT Next · Plataforma de validação de estruturas de bancos de dados
 
 Plataforma para gestão do ciclo de vida de arquivos contendo estruturas de bancos de dados e metadados técnicos (.csv, .txt, .sql), com pipeline automatizado de 20 etapas (ETP-001 a ETP-020), motor de validação de 16 regras (RV001 a RV016), catalogação de objetos (schemas, tabelas, colunas, views, procedures, sequences, constraints, relacionamentos), fila de homologação, trilha de auditoria e relatórios consolidados.
+
+## Destaques
+
+- Monorepo TypeScript com frontend React, API Express e tipos compartilhados.
+- Pipeline automatizado de processamento e validação técnica de arquivos.
+- PostgreSQL com Prisma e execução local reproduzível pelo Docker Compose.
 
 ## Stack
 
